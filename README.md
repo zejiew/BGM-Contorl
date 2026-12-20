@@ -1,8 +1,7 @@
 # 🌸 樱音 · 配乐管理器 (BGM & MV Manager)
+、
 
-> 构建by星汐&zejiew
-
-一款采用 **白 + 浅粉** 简洁大方配色的 Python 桌面配乐与音乐视频管理工具，基于 `PySide6`（含 Chromium `QtWebEngine` 内核）、`yt-dlp` 与 `FFmpeg` 构建。
+一款采用、 Python 桌面配乐与音乐视频管理工具，基于 `PySide6`（含 Chromium `QtWebEngine` 内核）、`yt-dlp` 与 `FFmpeg` 构建。
 
 ## 核心功能
 
